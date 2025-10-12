@@ -86,8 +86,7 @@ My interests include:
 ![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
 ![Packet Tracer](https://img.shields.io/badge/-Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
 ![ServiceNow](https://img.shields.io/badge/-ServiceNow-00A300?style=flat&logo=servicenow&logoColor=white)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/-Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+
 
 🧭 Frameworks, Standards & Models
 ![NIST](https://img.shields.io/badge/-NIST-003366?style=flat&logoColor=white)
