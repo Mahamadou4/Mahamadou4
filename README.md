@@ -55,6 +55,7 @@ My interests include:
 ![UML](https://img.shields.io/badge/-UML-02569B?style=flat&logoColor=white)
 ![Excel](https://img.shields.io/badge/-Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
 ![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat&logo=tableau&logoColor=white)
+![Extron GlobalViewer Enterprise](https://img.shields.io/badge/-Extron%20GlobalViewer%20Enterprise-0033A0?style=flat&logo=extron&logoColor=white)
 
 🧰 Developer Tools & Platforms
 ![JetBrains](https://img.shields.io/badge/-JetBrains-000000?style=flat&logo=jetbrains&logoColor=white)
@@ -66,7 +67,6 @@ My interests include:
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/-Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
-![Extron GlobalViewer Enterprise](https://img.shields.io/badge/-Extron%20GlobalViewer%20Enterprise-0033A0?style=flat&logo=extron&logoColor=white)
 
 📚 Libraries & Frameworks
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
