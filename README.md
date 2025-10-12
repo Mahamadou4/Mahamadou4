@@ -14,7 +14,8 @@
 ---
 **😎About Me**
 
-I’m passionate about building secure, data-driven, and scalable AI solutions that connect machine learning, IT/cloud architecture, and cybersecurity.
+I’m passionate about building secure, data-driven, and scalable AI solutions that connect machine learning,IT/cloud architecture, and cybersecurity.  
+Beyond tech, I’m committed to creating inclusive spaces and helping others from underrepresented communities break into technology through mentorship, collaboration, and community initiatives.  
 My interests include:
 
 🌐 Cloud & Infrastructure Security
