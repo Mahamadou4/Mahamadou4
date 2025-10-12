@@ -1,12 +1,15 @@
 **Hi, I'm Mahamadou 🎯**
 
-🎓 Computer Information Systems @ Baruch College, Zicklin School of Business
+🎓 B.B.A. in Computer Information Systems @ Baruch College, Zicklin School of Business  
 
-📚 Break Through Tech AI Fellow @ Cornell Tech
+📚 Break Through Tech AI Fellow @ Cornell Tech  
 
-💼 Solutions Architect Intern (GenAI/ML) @ NBCUniversal | AI/ML Fellow @ Snowflake
+💼 Solutions Architect Intern (GenAI/ML) @ NBCUniversal | AI/ML Fellow @ Snowflake  
 
-🗽 Based in New York, NY
+<img src="https://github.com/user-attachments/assets/036287d3-00fb-49bc-87f1-24b32a4e89f0" alt="ColorStack Baruch Logo" width="22"/> Vice President @ ColorStack Baruch Chapter 
+
+
+🗽 Based in New York, NY 
 
 ---
 **😎About Me**
