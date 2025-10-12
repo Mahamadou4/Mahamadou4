@@ -24,7 +24,7 @@ My interests include:
 	
 📊 Data Analytics & Visualization
 	
-🧩 Solutions Architecture & Automation
+⚡️ Solutions Architecture & Automation
 
 📫 Reach me: Mahamadou.Nimaga@baruchmail.cuny.edu 
 
