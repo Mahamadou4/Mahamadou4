@@ -66,6 +66,7 @@ My interests include:
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat&logo=googlecloud&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/-Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
+![Extron GlobalViewer Enterprise](https://img.shields.io/badge/-Extron%20GlobalViewer%20Enterprise-0033A0?style=flat&logo=extron&logoColor=white)
 
 📚 Libraries & Frameworks
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white)
