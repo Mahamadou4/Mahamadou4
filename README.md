@@ -4,7 +4,7 @@
 
 📚 Break Through Tech AI Fellow @ Cornell Tech  
 
-💼 Solutions Architect Intern (GenAI/ML) @ NBCUniversal | AI/ML Fellow @ Snowflake  
+💼 Solutions Architect Intern @ NBCUniversal | AI/ML Fellow @ Snowflake  
 
 <img src="https://github.com/user-attachments/assets/036287d3-00fb-49bc-87f1-24b32a4e89f0" alt="ColorStack Baruch Logo" width="26"/> Vice President @ ColorStack Baruch Chapter
 
