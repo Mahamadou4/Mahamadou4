@@ -36,7 +36,7 @@ My interests include:
 
 | Project | Description | Tech |
 |--------|-------------|------|
-| [**Project 1**](GitHub Repo URL) | Built a [1-line description focused on measurable impact or functionality] | ,  |
+| [**AI Studio Project**](https://github.com/Mahamadou4/AI-Studio-Project) | Built a Streamlit Application |Pyhton,Streamlit |
 | [**Project 2**](GitHub Repo URL) | Developed [short impactful description] | ,  |
 | [**Project 3**](GitHub Repo URL) | Implemented [feature/solution] to solve [problem] | ,  |
 
